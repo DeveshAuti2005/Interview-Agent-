@@ -1,0 +1,100 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "Explain the difference between REST and GraphQL APIs",
+      "company": "Google",
+      "job_role": "Backend Engineer",
+      "difficulty": "medium",
+      "interview_type": "technical",
+      "skills": ["API Design", "GraphQL", "REST"],
+      "subjects": ["System Design"],
+      "short_answer": "REST uses fixed endpoints with methods, GraphQL uses a single endpoint with flexible queries",
+      "preparation_tips": "Study both paradigms, understand pros/cons of each"
+    },
+    {
+      "id": 2,
+      "question": "How do you handle database migrations in production?",
+      "company": "Microsoft",
+      "job_role": "Backend Engineer",
+      "difficulty": "hard",
+      "interview_type": "technical",
+      "skills": ["Database", "DevOps", "SQL"],
+      "subjects": ["Database Management"],
+      "short_answer": "Use versioned migrations, test thoroughly in staging, have rollback plan",
+      "preparation_tips": "Talk about tools like Alembic or Liquibase, discuss zero-downtime migrations"
+    },
+    {
+      "id": 3,
+      "question": "Tell me about a time you resolved a conflict with a team member",
+      "company": "Amazon",
+      "job_role": "Software Engineer",
+      "difficulty": "medium",
+      "interview_type": "behavioral",
+      "skills": ["Communication", "Teamwork", "Leadership"],
+      "subjects": ["Soft Skills"],
+      "short_answer": "Use STAR method: Situation, Task, Action, Result. Show empathy and problem-solving",
+      "preparation_tips": "Prepare 3-4 stories showing leadership and collaboration. Be honest and humble"
+    },
+    {
+      "id": 4,
+      "question": "Describe your experience with microservices architecture",
+      "company": "Netflix",
+      "job_role": "Senior Backend Engineer",
+      "difficulty": "hard",
+      "interview_type": "technical",
+      "skills": ["Microservices", "System Design", "Kubernetes"],
+      "subjects": ["Architecture"],
+      "short_answer": "Discuss service decomposition, communication patterns (sync/async), deployment strategies",
+      "preparation_tips": "Study Docker, Kubernetes, service mesh. Know trade-offs vs monolithic"
+    },
+    {
+      "id": 5,
+      "question": "How would you optimize a slow SQL query?",
+      "company": "Facebook",
+      "job_role": "Database Engineer",
+      "difficulty": "medium",
+      "interview_type": "technical",
+      "skills": ["SQL", "Performance", "Indexing"],
+      "subjects": ["Databases"],
+      "short_answer": "Analyze EXPLAIN plan, add strategic indexes, optimize joins, consider denormalization",
+      "preparation_tips": "Practice with EXPLAIN/ANALYZE, understand query optimization techniques"
+    },
+    {
+      "id": 6,
+      "question": "What are the principles of RESTful API design?",
+      "company": "Google",
+      "job_role": "Backend Engineer",
+      "difficulty": "medium",
+      "interview_type": "technical",
+      "skills": ["API Design", "REST", "HTTP"],
+      "subjects": ["Web Services"],
+      "short_answer": "Client-server, stateless, cacheable, uniform interface, layered system, code on demand",
+      "preparation_tips": "Know the 6 REST constraints, be able to explain each one with examples"
+    },
+    {
+      "id": 7,
+      "question": "How do you approach debugging a production issue?",
+      "company": "Microsoft",
+      "job_role": "Software Engineer",
+      "difficulty": "medium",
+      "interview_type": "behavioral",
+      "skills": ["Problem Solving", "Debugging", "Communication"],
+      "subjects": ["Soft Skills"],
+      "short_answer": "Gather information, reproduce issue, isolate variables, verify fix, document learnings",
+      "preparation_tips": "Tell a real story of a production issue you debugged. Show systematic approach"
+    },
+    {
+      "id": 8,
+      "question": "Explain the CAP theorem and its implications",
+      "company": "Amazon",
+      "job_role": "Senior Backend Engineer",
+      "difficulty": "hard",
+      "interview_type": "technical",
+      "skills": ["Distributed Systems", "Databases", "System Design"],
+      "subjects": ["Distributed Systems"],
+      "short_answer": "Consistency, Availability, Partition tolerance - can only guarantee 2 of 3",
+      "preparation_tips": "Understand trade-offs, know real-world examples (MongoDB, Cassandra, etc)"
+    }
+  ]
+}
